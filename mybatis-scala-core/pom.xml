@@ -40,6 +40,9 @@
   <properties>
     <!-- Suppress Scala 2 -doc-title option that breaks Scala 3 scaladoc -->
     <doctitle />
+
+    <!-- Jacoco minimum code coverage -->
+    <jacoco.minimum.coverage>0.51</jacoco.minimum.coverage>
   </properties>
 
   <dependencies>
