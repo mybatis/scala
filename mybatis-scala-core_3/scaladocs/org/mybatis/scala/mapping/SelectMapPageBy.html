@@ -1,0 +1,622 @@
+<!DOCTYPE html><html data-pathToRoot="../../../../" data-rawLocation="org/mybatis/scala/mapping/SelectMapPageBy" data-dynamicSideMenu="false"><head><meta charset="utf-8"></meta><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"></meta><title>SelectMapPageBy</title><link rel="shortcut icon" type="image/x-icon" href="../../../../favicon.ico"></link><script type="text/javascript" src="../../../../scripts/theme.js"></script><script type="text/javascript" src="../../../../scripts/searchData.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/scastieConfiguration.js" defer="true"></script><link rel="stylesheet" href="../../../../styles/theme/bundle.css"></link><link rel="stylesheet" href="../../../../styles/theme/components/bundle.css"></link><link rel="stylesheet" href="../../../../styles/theme/components/button/bundle.css"></link><link rel="stylesheet" href="../../../../styles/theme/layout/bundle.css"></link><link rel="stylesheet" href="../../../../styles/dotty-icons.css"></link><link rel="stylesheet" href="../../../../styles/filter-bar.css"></link><link rel="stylesheet" href="../../../../styles/searchbar.css"></link><link rel="stylesheet" href="../../../../styles/social-links.css"></link><link rel="stylesheet" href="../../../../styles/versions-dropdown.css"></link><link rel="stylesheet" href="../../../../styles/content-contributors.css"></link><script type="text/javascript" src="../../../../hljs/highlight.pack.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/hljs-scala3.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/ux.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/common/component.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/common/utils.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/FilterBar.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/DocumentableList.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/Input.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/FilterGroup.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/components/Filter.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/scaladoc-scalajs.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/contributors.js" defer="true"></script><script type="text/javascript" src="https://d3js.org/d3.v6.min.js" defer="true"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/graphlib-dot@0.6.2/dist/graphlib-dot.min.js" defer="true"></script><script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/dagre-d3/0.6.1/dagre-d3.min.js" defer="true"></script><script type="text/javascript" src="https://scastie.scala-lang.org/embedded.js" defer="true"></script><script type="text/javascript" src="../../../../scripts/data.js" defer="true"></script><script>var pathToRoot = "../../../../";</script></head><body><div id=""><div id="header" class="body-small"><div class="header-container-left"><a href="../../../../" class="logo-container"><span class="project-name h300">root</span></a><span onclick="dropdownHandler(event)" class="text-button with-arrow" id="dropdown-trigger"><a></a></span><div id="version-dropdown" class="dropdown-menu"></div></div><div class="header-container-right"><button id="search-toggle" class="icon-button"></button><span id="theme-toggle" class="icon-button"></span><span id="mobile-menu-toggle" class="icon-button hamburger"></span></div></div><div id="mobile-menu"><div class="mobile-menu-header body-small"><span class="mobile-menu-logo"><span class="project-name h300">root</span></span><button id="mobile-menu-close" class="icon-button close"></button></div><div class="mobile-menu-container body-medium"><input id="mobile-scaladoc-searchbar-input" class="scaladoc-searchbar-input" type="search" placeholder="Find anything"></input><span id="mobile-theme-toggle" class="mobile-menu-item mode"></span></div></div><span id="mobile-sidebar-toggle" class="floating-button"></span><div id="leftColumn" class="body-small"><div class="switcher-container"><a id="api-nav-button" class="switcher h100 selected" href="../../../../index.html">API</a></div><nav id="api-nav" class="side-menu"><div class="ni n0 expanded"><span class="nh h100 expanded cs"><button class="ar icon-button expanded"></button><a href="../../scala.html"><span class="micon pa"></span><span>org.mybatis.scala</span></a></span><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="../cache.html"><span class="micon pa"></span><span>cache</span></a></span><div class="ni n2 "><span class="nh "><a href="../cache/Eviction$.html"><span class="micon ob"></span><span>Eviction</span></a></span></div></div><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="../config.html"><span class="micon pa"></span><span>config</span></a></span><div class="ni n2 "><span class="nh "><a href="../config/ArrayBufferWrapper.html"><span class="micon cl"></span><span>ArrayBufferWrapper</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="../config/AutoMappingBehavior.html"><span class="micon cl"></span><span>AutoMappingBehavior</span></a></span><div class="ni n3 "><span class="nh "><a href="../config/AutoMappingBehavior$FULL$.html"><span class="micon ob"></span><span>FULL</span></a></span></div><div class="ni n3 "><span class="nh "><a href="../config/AutoMappingBehavior$NONE$.html"><span class="micon ob"></span><span>NONE</span></a></span></div><div class="ni n3 "><span class="nh "><a href="../config/AutoMappingBehavior$PARTIAL$.html"><span class="micon ob"></span><span>PARTIAL</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="../config/CollectionObjectWrapper.html"><span class="micon cl"></span><span>CollectionObjectWrapper</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="../config/Configuration$.html"><span class="micon ob"></span><span>Configuration</span></a></span><div class="ni n3 "><span class="nh "><a href="../config/Configuration$$Builder.html"><span class="micon cl"></span><span>Builder</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="../config/Configuration.html"><span class="micon cl"></span><span>Configuration</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../config/ConfigurationException.html"><span class="micon cl"></span><span>ConfigurationException</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../config/ConfigurationSpace.html"><span class="micon cl"></span><span>ConfigurationSpace</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="../config/DefaultObjectFactory.html"><span class="micon cl"></span><span>DefaultObjectFactory</span></a></span><div class="ni n3 "><span class="nh "><a href="../config/DefaultObjectFactory$CacheKey.html"><span class="micon cl"></span><span>CacheKey</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="../config/DefaultObjectWrapperFactory.html"><span class="micon cl"></span><span>DefaultObjectWrapperFactory</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../config/DefaultScriptingDriver$.html"><span class="micon ob"></span><span>DefaultScriptingDriver</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../config/Environment.html"><span class="micon cl"></span><span>Environment</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../config/HashSetWrapper.html"><span class="micon cl"></span><span>HashSetWrapper</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="../config/LocalCacheScope.html"><span class="micon cl"></span><span>LocalCacheScope</span></a></span><div class="ni n3 "><span class="nh "><a href="../config/LocalCacheScope$SESSION$.html"><span class="micon ob"></span><span>SESSION</span></a></span></div><div class="ni n3 "><span class="nh "><a href="../config/LocalCacheScope$STATEMENT$.html"><span class="micon ob"></span><span>STATEMENT</span></a></span></div></div></div><div class="ni n1 expanded"><span class="nh h100 expanded cs"><button class="ar icon-button expanded"></button><a href="../mapping.html"><span class="micon pa"></span><span>mapping</span></a></span><div class="ni n2 "><span class="nh "><a href="AutoMappingBehaviour.html"><span class="micon tr"></span><span>AutoMappingBehaviour</span></a></span></div><div class="ni n2 "><span class="nh "><a href="AutoMappingDisabled$.html"><span class="micon ob"></span><span>AutoMappingDisabled</span></a></span></div><div class="ni n2 "><span class="nh "><a href="AutoMappingEnabled$.html"><span class="micon ob"></span><span>AutoMappingEnabled</span></a></span></div><div class="ni n2 "><span class="nh "><a href="AutoMappingInherited$.html"><span class="micon ob"></span><span>AutoMappingInherited</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="Binding$.html"><span class="micon ob"></span><span>Binding</span></a></span><div class="ni n3 "><span class="nh "><a href="Binding$$Param.html"><span class="micon cl"></span><span>Param</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="Case.html"><span class="micon cl"></span><span>Case</span></a></span></div><div class="ni n2 "><span class="nh "><a href="Delete.html"><span class="micon cl"></span><span>Delete</span></a></span></div><div class="ni n2 "><span class="nh "><a href="Insert.html"><span class="micon cl"></span><span>Insert</span></a></span></div><div class="ni n2 "><span class="nh "><a href="JdbcGeneratedKey$.html"><span class="micon ob"></span><span>JdbcGeneratedKey</span></a></span></div><div class="ni n2 "><span class="nh "><a href="JdbcGeneratedKey.html"><span class="micon cl"></span><span>JdbcGeneratedKey</span></a></span></div><div class="ni n2 "><span class="nh "><a href="JdbcType$.html"><span class="micon ob"></span><span>JdbcType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="JdbcType.html"><span class="micon tr"></span><span>JdbcType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="KeyGenerator.html"><span class="micon tr"></span><span>KeyGenerator</span></a></span></div><div class="ni n2 "><span class="nh "><a href="ModeIN$.html"><span class="micon ob"></span><span>ModeIN</span></a></span></div><div class="ni n2 "><span class="nh "><a href="ModeINOUT$.html"><span class="micon ob"></span><span>ModeINOUT</span></a></span></div><div class="ni n2 "><span class="nh "><a href="ModeOUT$.html"><span class="micon ob"></span><span>ModeOUT</span></a></span></div><div class="ni n2 "><span class="nh "><a href="OptionTypeHandler.html"><span class="micon cl"></span><span>OptionTypeHandler</span></a></span></div><div class="ni n2 "><span class="nh "><a href="ParamModeEnum.html"><span class="micon cl"></span><span>ParamModeEnum</span></a></span></div><div class="ni n2 "><span class="nh "><a href="Perform.html"><span class="micon cl"></span><span>Perform</span></a></span></div><div class="ni n2 "><span class="nh "><a href="ResultMap.html"><span class="micon cl"></span><span>ResultMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="ResultSetType$.html"><span class="micon ob"></span><span>ResultSetType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="ResultSetType.html"><span class="micon tr"></span><span>ResultSetType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SQLFunction0.html"><span class="micon tr"></span><span>SQLFunction0</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SQLFunction1.html"><span class="micon tr"></span><span>SQLFunction1</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SQLFunction2.html"><span class="micon tr"></span><span>SQLFunction2</span></a></span></div><div class="ni n2 "><span class="nh "><a href="Select.html"><span class="micon tr"></span><span>Select</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectList.html"><span class="micon cl"></span><span>SelectList</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectListBy.html"><span class="micon cl"></span><span>SelectListBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectListByMap.html"><span class="micon cl"></span><span>SelectListByMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectListPage.html"><span class="micon cl"></span><span>SelectListPage</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectListPageBy.html"><span class="micon cl"></span><span>SelectListPageBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectMap.html"><span class="micon cl"></span><span>SelectMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectMapBy.html"><span class="micon cl"></span><span>SelectMapBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectMapPage.html"><span class="micon cl"></span><span>SelectMapPage</span></a></span></div><div class="ni n2 expanded"><span class="nh h100 selected"><a href="#"><span class="micon cl"></span><span>SelectMapPageBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectOne.html"><span class="micon cl"></span><span>SelectOne</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectOneBy.html"><span class="micon cl"></span><span>SelectOneBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SelectOneByMap.html"><span class="micon cl"></span><span>SelectOneByMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="SqlGeneratedKey.html"><span class="micon cl"></span><span>SqlGeneratedKey</span></a></span></div><div class="ni n2 "><span class="nh "><a href="Statement.html"><span class="micon tr"></span><span>Statement</span></a></span></div><div class="ni n2 "><span class="nh "><a href="StatementType$.html"><span class="micon ob"></span><span>StatementType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="StatementType.html"><span class="micon tr"></span><span>StatementType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="T.html"><span class="micon cl"></span><span>T</span></a></span></div><div class="ni n2 "><span class="nh "><a href="T$.html"><span class="micon ob"></span><span>T</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="TypeHandlers$.html"><span class="micon ob"></span><span>TypeHandlers</span></a></span><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptBigDecimalTypeHandler.html"><span class="micon cl"></span><span>OptBigDecimalTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptBlobTypeHandler.html"><span class="micon cl"></span><span>OptBlobTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptBooleanTypeHandler.html"><span class="micon cl"></span><span>OptBooleanTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptByteTypeHandler.html"><span class="micon cl"></span><span>OptByteTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptClobTypeHandler.html"><span class="micon cl"></span><span>OptClobTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptDateTypeHandler.html"><span class="micon cl"></span><span>OptDateTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptDoubleTypeHandler.html"><span class="micon cl"></span><span>OptDoubleTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptFloatTypeHandler.html"><span class="micon cl"></span><span>OptFloatTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptIntegerTypeHandler.html"><span class="micon cl"></span><span>OptIntegerTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptLongTypeHandler.html"><span class="micon cl"></span><span>OptLongTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptNClobTypeHandler.html"><span class="micon cl"></span><span>OptNClobTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptNStringTypeHandler.html"><span class="micon cl"></span><span>OptNStringTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptShortTypeHandler.html"><span class="micon cl"></span><span>OptShortTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptStringTypeHandler.html"><span class="micon cl"></span><span>OptStringTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptTimeTypeHandler.html"><span class="micon cl"></span><span>OptTimeTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="TypeHandlers$$OptTimestampTypeHandler.html"><span class="micon cl"></span><span>OptTimestampTypeHandler</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="Update.html"><span class="micon cl"></span><span>Update</span></a></span></div></div><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="../session.html"><span class="micon pa"></span><span>session</span></a></span><div class="ni n2 "><span class="nh "><a href="../session/ExecutorType$.html"><span class="micon ob"></span><span>ExecutorType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/ExecutorType.html"><span class="micon tr"></span><span>ExecutorType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/ResultHandlerDelegator.html"><span class="micon cl"></span><span>ResultHandlerDelegator</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/RowBounds.html"><span class="micon cl"></span><span>RowBounds</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/Session.html"><span class="micon cl"></span><span>Session</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/SessionManager.html"><span class="micon cl"></span><span>SessionManager</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/SessionManager$.html"><span class="micon ob"></span><span>SessionManager</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/TransactionIsolationLevel.html"><span class="micon tr"></span><span>TransactionIsolationLevel</span></a></span></div><div class="ni n2 "><span class="nh "><a href="../session/TransactionIsolationLevel$.html"><span class="micon ob"></span><span>TransactionIsolationLevel</span></a></span></div></div></div></nav></div><div id="scaladoc-searchBar"></div><div id="main"><div class="breadcrumbs container"><a href="../../../../index.html">root</a>/<a href="../../scala.html">org.mybatis.scala</a>/<a href="../mapping.html">org.mybatis.scala.mapping</a>/<a href="SelectMapPageBy.html">SelectMapPageBy</a></div><div id="content" class="body-medium"><div><div class="cover-header">
+ <span class="icon"><span class="micon cl"></span></span>
+ <h1 class="h600 single">SelectMapPageBy</h1>
+</div>
+<div class="fqname body-large">
+ <span>org.mybatis.scala.mapping.SelectMapPageBy</span>
+</div>
+<div class="main-signature mono-small-block">
+ <div class="signature">
+  <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="SelectMapPageBy.html" t="n" class="documentableName ">SelectMapPageBy</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultKey</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultValue</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">mapKey</span>: <span data-unresolved-link="" t="t">String</span>)(<span t="k">using </span><span t="k"></span><span data-unresolved-link="" t="n">evidence$1</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">Param</span>], <span t="k"></span><span data-unresolved-link="" t="n">evidence$2</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">ResultValue</span>])<span t="k"> extends </span><a href="Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="SQLFunction2.html" t="t">SQLFunction2</a>[<span t="t">Param</span>, <a href="../session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]</span>
+ </div>
+</div>
+<div class="cover">
+ <div class="doc">
+  <p>Query for a Map of objects with RowBounds and one input parameter.</p>
+  <p>== Details == This class defines a function: ((Param, RowBounds) =&gt; Map[ResultKey, ResultValue])</p>
+  <p>== Sample code ==</p>
+  <div class="snippet mono-small-block">
+   <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val peopleMapById = new SelectMapPageBy[String,Long,Person](mapKey="id") {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE name LIKE #{name}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val people = peopleMapById("John%", RowBounds(100,20))
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   val p = people(3)
+</span><span line-number="11" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="12" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+   <div class="buttons"></div>
+  </div>
+ </div>
+ <section id="attributes">
+  <h2 class="h500">Type parameters</h2>
+  <dl class="attributes">
+   <dt class="body-small">Param</dt>
+   <dd class="body-medium">
+    <p>input parameter type</p>
+   </dd>
+   <dt class="body-small">ResultKey</dt>
+   <dd class="body-medium">
+    <p>map Key type</p>
+   </dd>
+   <dt class="body-small">ResultValue</dt>
+   <dd class="body-medium">
+    <p>map Value type</p>
+   </dd>
+  </dl>
+  <h2 class="h500">Value parameters</h2>
+  <dl class="attributes">
+   <dt class="body-small">mapKey</dt>
+   <dd class="body-medium">
+    <p>Property to be used as map key</p>
+   </dd>
+  </dl>
+  <h2 class="h500">Attributes</h2>
+  <dl class="attributes">
+   <dt class="body-small">Graph</dt>
+   <dd class="body-medium">
+    <div id="inheritance-diagram" class="diagram-class showGraph">
+     <button type="button" class="label-only-button" onclick="zoomOut()">Reset zoom</button><button type="button" class="label-only-button" onclick="hideGraph()">Hide graph</button><button type="button" class="label-only-button" onclick="showGraph()">Show graph</button>
+     <svg id="graph"></svg>
+     <script type="text/dot" id="dot"> digraph g {
+ node0 [id=node0, label="<span style=\"color: #FFFFFF;\">class <a href=\"SelectMapPageBy.html\" t=\"n\">SelectMapPageBy</a>[<span t=\"t\">Param</span>, <span t=\"t\">ResultKey</span>, <span t=\"t\">ResultValue</span>]</span>", class="class vertex"];
+node1 [id=node1, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Object</span></span>", class="class vertex"];
+node2 [id=node2, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Any</span></span>", class="class vertex"];
+node3 [id=node3, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Matchable</span></span>", class="trait vertex"];
+node4 [id=node4, label="<span style=\"color: #FFFFFF;\">sealed trait <a href=\"Select.html\" t=\"n\">Select</a></span>", class="trait vertex"];
+node5 [id=node5, label="<span style=\"color: #FFFFFF;\">trait <a href=\"Statement.html\" t=\"n\">Statement</a></span>", class="trait vertex"];
+node6 [id=node6, label="<span style=\"color: #FFFFFF;\">trait <a href=\"SQLFunction2.html\" t=\"n\">SQLFunction2</a>[<span t=\"t\">Param</span>, <a href=\"../session/RowBounds.html\" t=\"t\">RowBounds</a>, <span data-unresolved-link=\"\" t=\"t\">Map</span>[<span t=\"t\">ResultKey</span>, <span t=\"t\">ResultValue</span>]]</span>", class="trait vertex"];
+
+
+ node0 -> node1;
+node1 -> node2;
+node1 -> node3;
+node3 -> node2;
+node0 -> node4;
+node4 -> node1;
+node4 -> node5;
+node5 -> node1;
+node0 -> node6;
+node6 -> node1;
+
+}
+</script>
+    </div>
+   </dd>
+   <dt class="body-small">Supertypes</dt>
+   <dd class="body-medium">
+    <div class="mono-small-block supertypes">
+     <div>
+      trait <a href="SQLFunction2.html" t="n">SQLFunction2</a>[<span t="t">Param</span>, <a href="../session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]
+     </div>
+     <div>
+      trait <a href="Select.html" t="n">Select</a>
+     </div>
+     <div>
+      trait <a href="Statement.html" t="n">Statement</a>
+     </div>
+     <div>
+      class <span data-unresolved-link="" t="n">Object</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">Matchable</span>
+     </div>
+     <div>
+      class <span data-unresolved-link="" t="n">Any</span>
+     </div>
+     <span class="show-all-code show-content text-button h100">Show all</span>
+    </div>
+   </dd>
+  </dl>
+ </section>
+</div>
+<section id="members-list">
+ <h2 class="h500">Members list</h2>
+ <div class="documentableFilter">
+  <div class="filtersContainer"></div>
+  <input class="filterableInput" placeholder="Filter by any phrase" data-test-id="filterBarInput" type="search"><button class="clearButton label-only-button" data-test-id="filterBarClearButton">Clear all</button>
+ </div>
+ <div class="membersList expand">
+  <div class="tabs">
+   <div class="contents">
+    <section id="Value-members">
+     <div data-togglable="Value members" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Value members" class="h400">Value members</h3>
+      </div>
+      <section id="Concrete-methods">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Concrete methods</h4>
+        </div>
+        <div class="documentableElement" id="apply-fffff346">
+         <div class="documentableElement-expander">
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SelectMapPageBy.html#apply-fffff346" t="n" class="documentableName ">apply</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">param</span>: <span t="t">Param</span>, <span t="k"></span><span data-unresolved-link="" t="n">rowBounds</span>: <a href="../session/RowBounds.html" t="t">RowBounds</a>)(<span t="k">implicit </span><span t="k"></span><span data-unresolved-link="" t="n">s</span>: <a href="../session/Session.html" t="t">Session</a>): <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="parameterTypeClass-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SelectMapPageBy.html#parameterTypeClass-0" t="n" class="documentableName ">parameterTypeClass</a>: <span data-unresolved-link="" t="t">Class</span>[<span t="k">_</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Returns the Class of the input parameter.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Returns the Class of the input parameter.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small"></dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="resultTypeClass-0">
+         <div class="documentableElement-expander">
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SelectMapPageBy.html#resultTypeClass-0" t="n" class="documentableName ">resultTypeClass</a>: <span data-unresolved-link="" t="t">Class</span>[<span t="k">_</span>]
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Inherited-methods">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited methods</h4>
+        </div>
+        <div class="documentableElement" id="execute-fffff7d2" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SelectMapPageBy.html#execute-fffff7d2" t="n" class="documentableName ">execute</a>[<span t="k"></span><span data-unresolved-link="" t="t">A</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">command</span>: <span t="k">=&gt;</span> <span data-unresolved-link="" t="t">A</span>): <span data-unresolved-link="" t="t">A</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#execute-fffff7d2">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Inherited-and-Abstract-methods">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited and Abstract methods</h4>
+        </div>
+        <div class="documentableElement" id="xsql-0" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="SelectMapPageBy.html#xsql-0" t="n" class="documentableName ">xsql</a>: <a href="../mapping.html#XSQL-0" t="t">XSQL</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Dynamic SQL definition, an xml node with root &lt;xsql&gt; == Code sample == As simple as an static SQL:</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Dynamic SQL definition, an xml node with root &lt;xsql&gt; == Code sample == As simple as an static SQL:</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span><span class="hideable"> </span>def xsql = "SELECT * FROM mytable WHERE id = #{{id}}"
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+              <p>Or using dynamic tags:</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> def xsql =
+</span><span line-number="2" class=""><span class="tooltip-container"></span>
+</span><span line-number="3" class=""><span class="tooltip-container"></span>     SELECT *
+</span><span line-number="4" class=""><span class="tooltip-container"></span>     FROM mytable
+</span><span line-number="5" class=""><span class="tooltip-container"></span>
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span>         name like #{{name}}
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#xsql-0">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Inherited-fields">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited fields</h4>
+        </div>
+        <div class="documentableElement" id="databaseId-0" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#databaseId-0" t="n" class="documentableName ">databaseId</a>: <span data-unresolved-link="" t="t">String</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Vendor ID</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Vendor ID</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#databaseId-0">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="fetchSize-0" data-f-inherited="Select">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#fetchSize-0" t="n" class="documentableName ">fetchSize</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>This is a driver hint that will attempt to cause the driver to return results in batches of rows numbering in size equal to this setting. Default is unset (driver dependent).</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>This is a driver hint that will attempt to cause the driver to return results in batches of rows numbering in size equal to this setting. Default is unset (driver dependent).</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Select.html#fetchSize-0">Select</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="flushCache-0" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#flushCache-0" t="n" class="documentableName ">flushCache</a>: <span data-unresolved-link="" t="t">Boolean</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Setting this to true will cause the cache to be flushed whenever this statement is called. Default: false for select statements.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Setting this to true will cause the cache to be flushed whenever this statement is called. Default: false for select statements.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#flushCache-0">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="fqi-0" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#fqi-0" t="n" class="documentableName ">fqi</a>: <span t="t">FQI</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Fully qualified identifier of the statement. Autogenerated by the configuration space.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Fully qualified identifier of the statement. Autogenerated by the configuration space.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#fqi-0">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="languageDriver-0" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#languageDriver-0" t="n" class="documentableName ">languageDriver</a>: <a href="../config/DefaultScriptingDriver$.html" t="t">DefaultScriptingDriver</a>.<span t="k">type</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Scripting driver</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Scripting driver</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#languageDriver-0">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="resultMap-0" data-f-inherited="Select">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#resultMap-0" t="n" class="documentableName ">resultMap</a>: <a href="ResultMap.html" t="t">ResultMap</a>[<span t="k">_</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A reference to an external resultMap. Result maps are the most powerful feature of MyBatis, and with a good understanding of them, many difficult mapping cases can be solved.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A reference to an external resultMap. Result maps are the most powerful feature of MyBatis, and with a good understanding of them, many difficult mapping cases can be solved.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Select.html#resultMap-0">Select</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="resultSetType-0" data-f-inherited="Select">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#resultSetType-0" t="n" class="documentableName ">resultSetType</a>: <a href="ResultSetType.html" t="t">ResultSetType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Any one of FORWARD_ONLY|SCROLL_SENSITIVE|SCROLL_INSENSITIVE. Default FORWARD_ONLY.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Any one of FORWARD_ONLY|SCROLL_SENSITIVE|SCROLL_INSENSITIVE. Default FORWARD_ONLY.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Select.html#resultSetType-0">Select</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="statementType-0" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#statementType-0" t="n" class="documentableName ">statementType</a>: <a href="StatementType.html" t="t">StatementType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Any one of STATEMENT, PREPARED or CALLABLE. This causes MyBatis to use Statement, PreparedStatement or CallableStatement respectively. Default: PREPARED.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Any one of STATEMENT, PREPARED or CALLABLE. This causes MyBatis to use Statement, PreparedStatement or CallableStatement respectively. Default: PREPARED.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#statementType-0">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="timeout-0" data-f-inherited="Statement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#timeout-0" t="n" class="documentableName ">timeout</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>This sets the maximum time the driver will wait for the database to return from a request, before throwing an exception. Default is unset (driver dependent).</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>This sets the maximum time the driver will wait for the database to return from a request, before throwing an exception. Default is unset (driver dependent).</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Statement.html#timeout-0">Statement</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="useCache-0" data-f-inherited="Select">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">var </span></span><a href="SelectMapPageBy.html#useCache-0" t="n" class="documentableName ">useCache</a>: <span data-unresolved-link="" t="t">Boolean</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Setting this to true will cause the results of this statement to be cached. Default: true for select statements.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Setting this to true will cause the results of this statement to be cached. Default: true for select statements.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <a href="Select.html#useCache-0">Select</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
+   </div>
+  </div>
+ </div>
+</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Type parameters</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Value-members">Value members</a><ul><li><a href="#Concrete-methods">Concrete methods</a></li><li><a href="#Inherited-methods">Inherited methods</a></li><li><a href="#Inherited-and-Abstract-methods">Inherited and Abstract methods</a></li><li><a href="#Inherited-fields">Inherited fields</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small"><div class="left-container">Generated with</div><div class="right-container"><div class="text"></div></div><div class="text-mobile"></div></div></div></div></body></html>

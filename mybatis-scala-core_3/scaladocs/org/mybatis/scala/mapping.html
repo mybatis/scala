@@ -1,0 +1,3357 @@
+<!DOCTYPE html><html data-pathToRoot="../../../" data-rawLocation="org/mybatis/scala/mapping" data-dynamicSideMenu="false"><head><meta charset="utf-8"></meta><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"></meta><title>org.mybatis.scala.mapping</title><link rel="shortcut icon" type="image/x-icon" href="../../../favicon.ico"></link><script type="text/javascript" src="../../../scripts/theme.js"></script><script type="text/javascript" src="../../../scripts/searchData.js" defer="true"></script><script type="text/javascript" src="../../../scripts/scastieConfiguration.js" defer="true"></script><link rel="stylesheet" href="../../../styles/theme/bundle.css"></link><link rel="stylesheet" href="../../../styles/theme/components/bundle.css"></link><link rel="stylesheet" href="../../../styles/theme/components/button/bundle.css"></link><link rel="stylesheet" href="../../../styles/theme/layout/bundle.css"></link><link rel="stylesheet" href="../../../styles/dotty-icons.css"></link><link rel="stylesheet" href="../../../styles/filter-bar.css"></link><link rel="stylesheet" href="../../../styles/searchbar.css"></link><link rel="stylesheet" href="../../../styles/social-links.css"></link><link rel="stylesheet" href="../../../styles/versions-dropdown.css"></link><link rel="stylesheet" href="../../../styles/content-contributors.css"></link><script type="text/javascript" src="../../../hljs/highlight.pack.js" defer="true"></script><script type="text/javascript" src="../../../scripts/hljs-scala3.js" defer="true"></script><script type="text/javascript" src="../../../scripts/ux.js" defer="true"></script><script type="text/javascript" src="../../../scripts/common/component.js" defer="true"></script><script type="text/javascript" src="../../../scripts/common/utils.js" defer="true"></script><script type="text/javascript" src="../../../scripts/components/FilterBar.js" defer="true"></script><script type="text/javascript" src="../../../scripts/components/DocumentableList.js" defer="true"></script><script type="text/javascript" src="../../../scripts/components/Input.js" defer="true"></script><script type="text/javascript" src="../../../scripts/components/FilterGroup.js" defer="true"></script><script type="text/javascript" src="../../../scripts/components/Filter.js" defer="true"></script><script type="text/javascript" src="../../../scripts/scaladoc-scalajs.js" defer="true"></script><script type="text/javascript" src="../../../scripts/contributors.js" defer="true"></script><script type="text/javascript" src="https://d3js.org/d3.v6.min.js" defer="true"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/graphlib-dot@0.6.2/dist/graphlib-dot.min.js" defer="true"></script><script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/dagre-d3/0.6.1/dagre-d3.min.js" defer="true"></script><script type="text/javascript" src="https://scastie.scala-lang.org/embedded.js" defer="true"></script><script type="text/javascript" src="../../../scripts/data.js" defer="true"></script><script>var pathToRoot = "../../../";</script></head><body><div id=""><div id="header" class="body-small"><div class="header-container-left"><a href="../../../" class="logo-container"><span class="project-name h300">root</span></a><span onclick="dropdownHandler(event)" class="text-button with-arrow" id="dropdown-trigger"><a></a></span><div id="version-dropdown" class="dropdown-menu"></div></div><div class="header-container-right"><button id="search-toggle" class="icon-button"></button><span id="theme-toggle" class="icon-button"></span><span id="mobile-menu-toggle" class="icon-button hamburger"></span></div></div><div id="mobile-menu"><div class="mobile-menu-header body-small"><span class="mobile-menu-logo"><span class="project-name h300">root</span></span><button id="mobile-menu-close" class="icon-button close"></button></div><div class="mobile-menu-container body-medium"><input id="mobile-scaladoc-searchbar-input" class="scaladoc-searchbar-input" type="search" placeholder="Find anything"></input><span id="mobile-theme-toggle" class="mobile-menu-item mode"></span></div></div><span id="mobile-sidebar-toggle" class="floating-button"></span><div id="leftColumn" class="body-small"><div class="switcher-container"><a id="api-nav-button" class="switcher h100 selected" href="../../../index.html">API</a></div><nav id="api-nav" class="side-menu"><div class="ni n0 expanded"><span class="nh h100 expanded cs"><button class="ar icon-button expanded"></button><a href="../scala.html"><span class="micon pa"></span><span>org.mybatis.scala</span></a></span><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="cache.html"><span class="micon pa"></span><span>cache</span></a></span><div class="ni n2 "><span class="nh "><a href="cache/Eviction$.html"><span class="micon ob"></span><span>Eviction</span></a></span></div></div><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="config.html"><span class="micon pa"></span><span>config</span></a></span><div class="ni n2 "><span class="nh "><a href="config/ArrayBufferWrapper.html"><span class="micon cl"></span><span>ArrayBufferWrapper</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="config/AutoMappingBehavior.html"><span class="micon cl"></span><span>AutoMappingBehavior</span></a></span><div class="ni n3 "><span class="nh "><a href="config/AutoMappingBehavior$FULL$.html"><span class="micon ob"></span><span>FULL</span></a></span></div><div class="ni n3 "><span class="nh "><a href="config/AutoMappingBehavior$NONE$.html"><span class="micon ob"></span><span>NONE</span></a></span></div><div class="ni n3 "><span class="nh "><a href="config/AutoMappingBehavior$PARTIAL$.html"><span class="micon ob"></span><span>PARTIAL</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="config/CollectionObjectWrapper.html"><span class="micon cl"></span><span>CollectionObjectWrapper</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="config/Configuration$.html"><span class="micon ob"></span><span>Configuration</span></a></span><div class="ni n3 "><span class="nh "><a href="config/Configuration$$Builder.html"><span class="micon cl"></span><span>Builder</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="config/Configuration.html"><span class="micon cl"></span><span>Configuration</span></a></span></div><div class="ni n2 "><span class="nh "><a href="config/ConfigurationException.html"><span class="micon cl"></span><span>ConfigurationException</span></a></span></div><div class="ni n2 "><span class="nh "><a href="config/ConfigurationSpace.html"><span class="micon cl"></span><span>ConfigurationSpace</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="config/DefaultObjectFactory.html"><span class="micon cl"></span><span>DefaultObjectFactory</span></a></span><div class="ni n3 "><span class="nh "><a href="config/DefaultObjectFactory$CacheKey.html"><span class="micon cl"></span><span>CacheKey</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="config/DefaultObjectWrapperFactory.html"><span class="micon cl"></span><span>DefaultObjectWrapperFactory</span></a></span></div><div class="ni n2 "><span class="nh "><a href="config/DefaultScriptingDriver$.html"><span class="micon ob"></span><span>DefaultScriptingDriver</span></a></span></div><div class="ni n2 "><span class="nh "><a href="config/Environment.html"><span class="micon cl"></span><span>Environment</span></a></span></div><div class="ni n2 "><span class="nh "><a href="config/HashSetWrapper.html"><span class="micon cl"></span><span>HashSetWrapper</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="config/LocalCacheScope.html"><span class="micon cl"></span><span>LocalCacheScope</span></a></span><div class="ni n3 "><span class="nh "><a href="config/LocalCacheScope$SESSION$.html"><span class="micon ob"></span><span>SESSION</span></a></span></div><div class="ni n3 "><span class="nh "><a href="config/LocalCacheScope$STATEMENT$.html"><span class="micon ob"></span><span>STATEMENT</span></a></span></div></div></div><div class="ni n1 expanded"><span class="nh h100 selected"><button class="ar icon-button expanded"></button><a href="#"><span class="micon pa"></span><span>mapping</span></a></span><div class="ni n2 "><span class="nh "><a href="mapping/AutoMappingBehaviour.html"><span class="micon tr"></span><span>AutoMappingBehaviour</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/AutoMappingDisabled$.html"><span class="micon ob"></span><span>AutoMappingDisabled</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/AutoMappingEnabled$.html"><span class="micon ob"></span><span>AutoMappingEnabled</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/AutoMappingInherited$.html"><span class="micon ob"></span><span>AutoMappingInherited</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="mapping/Binding$.html"><span class="micon ob"></span><span>Binding</span></a></span><div class="ni n3 "><span class="nh "><a href="mapping/Binding$$Param.html"><span class="micon cl"></span><span>Param</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="mapping/Case.html"><span class="micon cl"></span><span>Case</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/Delete.html"><span class="micon cl"></span><span>Delete</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/Insert.html"><span class="micon cl"></span><span>Insert</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/JdbcGeneratedKey$.html"><span class="micon ob"></span><span>JdbcGeneratedKey</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/JdbcGeneratedKey.html"><span class="micon cl"></span><span>JdbcGeneratedKey</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/JdbcType$.html"><span class="micon ob"></span><span>JdbcType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/JdbcType.html"><span class="micon tr"></span><span>JdbcType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/KeyGenerator.html"><span class="micon tr"></span><span>KeyGenerator</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/ModeIN$.html"><span class="micon ob"></span><span>ModeIN</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/ModeINOUT$.html"><span class="micon ob"></span><span>ModeINOUT</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/ModeOUT$.html"><span class="micon ob"></span><span>ModeOUT</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/OptionTypeHandler.html"><span class="micon cl"></span><span>OptionTypeHandler</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/ParamModeEnum.html"><span class="micon cl"></span><span>ParamModeEnum</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/Perform.html"><span class="micon cl"></span><span>Perform</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/ResultMap.html"><span class="micon cl"></span><span>ResultMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/ResultSetType$.html"><span class="micon ob"></span><span>ResultSetType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/ResultSetType.html"><span class="micon tr"></span><span>ResultSetType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SQLFunction0.html"><span class="micon tr"></span><span>SQLFunction0</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SQLFunction1.html"><span class="micon tr"></span><span>SQLFunction1</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SQLFunction2.html"><span class="micon tr"></span><span>SQLFunction2</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/Select.html"><span class="micon tr"></span><span>Select</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectList.html"><span class="micon cl"></span><span>SelectList</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectListBy.html"><span class="micon cl"></span><span>SelectListBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectListByMap.html"><span class="micon cl"></span><span>SelectListByMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectListPage.html"><span class="micon cl"></span><span>SelectListPage</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectListPageBy.html"><span class="micon cl"></span><span>SelectListPageBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectMap.html"><span class="micon cl"></span><span>SelectMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectMapBy.html"><span class="micon cl"></span><span>SelectMapBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectMapPage.html"><span class="micon cl"></span><span>SelectMapPage</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectMapPageBy.html"><span class="micon cl"></span><span>SelectMapPageBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectOne.html"><span class="micon cl"></span><span>SelectOne</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectOneBy.html"><span class="micon cl"></span><span>SelectOneBy</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SelectOneByMap.html"><span class="micon cl"></span><span>SelectOneByMap</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/SqlGeneratedKey.html"><span class="micon cl"></span><span>SqlGeneratedKey</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/Statement.html"><span class="micon tr"></span><span>Statement</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/StatementType$.html"><span class="micon ob"></span><span>StatementType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/StatementType.html"><span class="micon tr"></span><span>StatementType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/T.html"><span class="micon cl"></span><span>T</span></a></span></div><div class="ni n2 "><span class="nh "><a href="mapping/T$.html"><span class="micon ob"></span><span>T</span></a></span></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="mapping/TypeHandlers$.html"><span class="micon ob"></span><span>TypeHandlers</span></a></span><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptBigDecimalTypeHandler.html"><span class="micon cl"></span><span>OptBigDecimalTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptBlobTypeHandler.html"><span class="micon cl"></span><span>OptBlobTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptBooleanTypeHandler.html"><span class="micon cl"></span><span>OptBooleanTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptByteTypeHandler.html"><span class="micon cl"></span><span>OptByteTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptClobTypeHandler.html"><span class="micon cl"></span><span>OptClobTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptDateTypeHandler.html"><span class="micon cl"></span><span>OptDateTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptDoubleTypeHandler.html"><span class="micon cl"></span><span>OptDoubleTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptFloatTypeHandler.html"><span class="micon cl"></span><span>OptFloatTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptIntegerTypeHandler.html"><span class="micon cl"></span><span>OptIntegerTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptLongTypeHandler.html"><span class="micon cl"></span><span>OptLongTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptNClobTypeHandler.html"><span class="micon cl"></span><span>OptNClobTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptNStringTypeHandler.html"><span class="micon cl"></span><span>OptNStringTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptShortTypeHandler.html"><span class="micon cl"></span><span>OptShortTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptStringTypeHandler.html"><span class="micon cl"></span><span>OptStringTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptTimeTypeHandler.html"><span class="micon cl"></span><span>OptTimeTypeHandler</span></a></span></div><div class="ni n3 "><span class="nh "><a href="mapping/TypeHandlers$$OptTimestampTypeHandler.html"><span class="micon cl"></span><span>OptTimestampTypeHandler</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="mapping/Update.html"><span class="micon cl"></span><span>Update</span></a></span></div></div><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="session.html"><span class="micon pa"></span><span>session</span></a></span><div class="ni n2 "><span class="nh "><a href="session/ExecutorType$.html"><span class="micon ob"></span><span>ExecutorType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/ExecutorType.html"><span class="micon tr"></span><span>ExecutorType</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/ResultHandlerDelegator.html"><span class="micon cl"></span><span>ResultHandlerDelegator</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/RowBounds.html"><span class="micon cl"></span><span>RowBounds</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/Session.html"><span class="micon cl"></span><span>Session</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/SessionManager.html"><span class="micon cl"></span><span>SessionManager</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/SessionManager$.html"><span class="micon ob"></span><span>SessionManager</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/TransactionIsolationLevel.html"><span class="micon tr"></span><span>TransactionIsolationLevel</span></a></span></div><div class="ni n2 "><span class="nh "><a href="session/TransactionIsolationLevel$.html"><span class="micon ob"></span><span>TransactionIsolationLevel</span></a></span></div></div></div></nav></div><div id="scaladoc-searchBar"></div><div id="main"><div class="breadcrumbs container"><a href="../../../index.html">root</a>/<a href="../scala.html">org.mybatis.scala</a>/<a href="mapping.html">org.mybatis.scala.mapping</a></div><div id="content" class="body-medium"><div><div class="cover-header">
+ <span class="icon"><span class="micon pa"></span></span>
+ <h1 class="h600 single">org.mybatis.scala.mapping</h1>
+</div>
+<div class="fqname body-large">
+ <span></span>
+</div>
+<div class="main-signature mono-small-block">
+ <div class="signature">
+  <span class="modifiers"></span><span class="kind"><span t="k">package </span></span><a href="mapping.html" t="n" class="documentableName ">org.mybatis.scala.mapping</a>
+ </div>
+</div>
+<div class="cover">
+ <div class="doc">
+  <p>Statement and result mapping classes. == Code sample == Sample database</p>
+  <div class="snippet mono-small-block">
+   <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span>
+</span><span line-number="2" class=""><span class="tooltip-container"></span>CREATE TABLE people_group (
+</span><span line-number="3" class=""><span class="tooltip-container"></span>  id_ serial,
+</span><span line-number="4" class=""><span class="tooltip-container"></span>  name_ varchar(255),
+</span><span line-number="5" class=""><span class="tooltip-container"></span>  primary key (id_)
+</span><span line-number="6" class=""><span class="tooltip-container"></span>);
+</span><span line-number="7" class=""><span class="tooltip-container"></span>
+</span><span line-number="8" class=""><span class="tooltip-container"></span>CREATE TABLE person (
+</span><span line-number="9" class=""><span class="tooltip-container"></span>  id_ serial,
+</span><span line-number="10" class=""><span class="tooltip-container"></span>  first_name_ varchar(255),
+</span><span line-number="11" class=""><span class="tooltip-container"></span>  last_name_ varchar(255),
+</span><span line-number="12" class=""><span class="tooltip-container"></span>  group_id_ integer not null,
+</span><span line-number="13" class=""><span class="tooltip-container"></span>  primary key (id_),
+</span><span line-number="14" class=""><span class="tooltip-container"></span>  foreign key (group_id_) references people_group(id_)
+</span><span line-number="15" class=""><span class="tooltip-container"></span>);
+</span><span line-number="16" class=""><span class="tooltip-container"></span>
+</span><span line-number="17" class=""><span class="tooltip-container"></span>CREATE TABLE contact_info (
+</span><span line-number="18" class=""><span class="tooltip-container"></span>  id_ serial,
+</span><span line-number="19" class=""><span class="tooltip-container"></span>  owner_id_ integer not null,
+</span><span line-number="20" class=""><span class="tooltip-container"></span>  street_address_ varchar(255),
+</span><span line-number="21" class=""><span class="tooltip-container"></span>  phone_number_ varchar(20),
+</span><span line-number="22" class=""><span class="tooltip-container"></span>  primary key (id_),
+</span><span line-number="23" class=""><span class="tooltip-container"></span>  foreign key (owner_id_) references person(id_)
+</span><span line-number="24" class=""><span class="tooltip-container"></span>);
+</span></code></pre>
+   <div class="buttons"></div>
+  </div>
+  <p>Sample Model</p>
+  <div class="snippet mono-small-block">
+   <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span>
+</span><span line-number="2" class=""><span class="tooltip-container"></span> // Simple Group POJO
+</span><span line-number="3" class=""><span class="tooltip-container"></span> class Group {
+</span><span line-number="4" class=""><span class="tooltip-container"></span>   var id : Int = _
+</span><span line-number="5" class=""><span class="tooltip-container"></span>   var name : String = _
+</span><span line-number="6" class=""><span class="tooltip-container"></span> }
+</span><span line-number="7" class=""><span class="tooltip-container"></span>
+</span><span line-number="8" class=""><span class="tooltip-container"></span> // Simple ContactInfo POJO
+</span><span line-number="9" class=""><span class="tooltip-container"></span> class ContactInfo {
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   var id : Int = _
+</span><span line-number="11" class=""><span class="tooltip-container"></span>   var address : String = _
+</span><span line-number="12" class=""><span class="tooltip-container"></span>   var phone : String = _
+</span><span line-number="13" class=""><span class="tooltip-container"></span> }
+</span><span line-number="14" class=""><span class="tooltip-container"></span>
+</span><span line-number="15" class=""><span class="tooltip-container"></span> // Simple Person POJO
+</span><span line-number="16" class=""><span class="tooltip-container"></span> class Person {
+</span><span line-number="17" class=""><span class="tooltip-container"></span>   var id : Int = _
+</span><span line-number="18" class=""><span class="tooltip-container"></span>   var firstName : String = _
+</span><span line-number="19" class=""><span class="tooltip-container"></span>   var lastName : String = _
+</span><span line-number="20" class=""><span class="tooltip-container"></span>   var group : Group = _
+</span><span line-number="21" class=""><span class="tooltip-container"></span>   var contact : java.util.List[ContactInfo] = _
+</span><span line-number="22" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+   <div class="buttons"></div>
+  </div>
+  <p>Sample Mapping</p>
+  <div class="snippet mono-small-block">
+   <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span>
+</span><span line-number="2" class=""><span class="tooltip-container"></span>  // Define the result mapping
+</span><span line-number="3" class=""><span class="tooltip-container"></span>  resultMap = new ResultMap[Person] {
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span>    id(property="id", column="id_")
+</span><span line-number="6" class=""><span class="tooltip-container"></span>    result(property="firstName", column="first_name_")
+</span><span line-number="7" class=""><span class="tooltip-container"></span>    result(property="lastName", column="last_name_")
+</span><span line-number="8" class=""><span class="tooltip-container"></span>
+</span><span line-number="9" class=""><span class="tooltip-container"></span>    association[Group] (property="group", column="group_id_",
+</span><span line-number="10" class=""><span class="tooltip-container"></span>      resultMap= new ResultMap[Group] {
+</span><span line-number="11" class=""><span class="tooltip-container"></span>        id(property="id", column="group_id_")
+</span><span line-number="12" class=""><span class="tooltip-container"></span>        result(property="name", column="group_name_")
+</span><span line-number="13" class=""><span class="tooltip-container"></span>      }
+</span><span line-number="14" class=""><span class="tooltip-container"></span>    )
+</span><span line-number="15" class=""><span class="tooltip-container"></span>
+</span><span line-number="16" class=""><span class="tooltip-container"></span>    collection[ContactInfo] (property="contact", column="cinfo_id_",
+</span><span line-number="17" class=""><span class="tooltip-container"></span>      resultMap= new ResultMap[ContactInfo] {
+</span><span line-number="18" class=""><span class="tooltip-container"></span>        id(property="id", column="cinfo_id_")
+</span><span line-number="19" class=""><span class="tooltip-container"></span>        result(property="address", column="street_address_")
+</span><span line-number="20" class=""><span class="tooltip-container"></span>        result(property="phone", column="phone_number_")
+</span><span line-number="21" class=""><span class="tooltip-container"></span>      }
+</span><span line-number="22" class=""><span class="tooltip-container"></span>    )
+</span><span line-number="23" class=""><span class="tooltip-container"></span>  }
+</span></code></pre>
+   <div class="buttons"></div>
+  </div>
+ </div>
+ <section id="attributes">
+  <h2 class="h500">Attributes</h2>
+  <dl class="attributes"></dl>
+ </section>
+</div>
+<section id="members-list">
+ <h2 class="h500">Members list</h2>
+ <div class="documentableFilter">
+  <div class="filtersContainer"></div>
+  <input class="filterableInput" placeholder="Filter by any phrase" data-test-id="filterBarInput" type="search"><button class="clearButton label-only-button" data-test-id="filterBarClearButton">Clear all</button>
+ </div>
+ <div class="membersList expand">
+  <div class="tabs">
+   <div class="contents">
+    <section id="Type-members">
+     <div data-togglable="Type members" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Type members" class="h400">Type members</h3>
+      </div>
+      <section id="Classlikes">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Classlikes</h4>
+        </div>
+        <div class="documentableElement" data-f-keywords="sealed">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">sealed </span></span><span class="kind"><span t="k">trait </span></span><a href="mapping/AutoMappingBehaviour.html" t="n" class="documentableName ">AutoMappingBehaviour</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 object <a href="mapping/AutoMappingDisabled$.html" t="n">AutoMappingDisabled</a>
+                </div>
+                <div>
+                 object <a href="mapping/AutoMappingEnabled$.html" t="n">AutoMappingEnabled</a>
+                </div>
+                <div>
+                 object <a href="mapping/AutoMappingInherited$.html" t="n">AutoMappingInherited</a>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/AutoMappingDisabled$.html" t="n" class="documentableName ">AutoMappingDisabled</a><span t="k"> extends </span><a href="mapping/AutoMappingBehaviour.html" t="t">AutoMappingBehaviour</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/AutoMappingBehaviour.html" t="n">AutoMappingBehaviour</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/AutoMappingDisabled$.html" t="n">AutoMappingDisabled</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/AutoMappingEnabled$.html" t="n" class="documentableName ">AutoMappingEnabled</a><span t="k"> extends </span><a href="mapping/AutoMappingBehaviour.html" t="t">AutoMappingBehaviour</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/AutoMappingBehaviour.html" t="n">AutoMappingBehaviour</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/AutoMappingEnabled$.html" t="n">AutoMappingEnabled</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/AutoMappingInherited$.html" t="n" class="documentableName ">AutoMappingInherited</a><span t="k"> extends </span><a href="mapping/AutoMappingBehaviour.html" t="t">AutoMappingBehaviour</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/AutoMappingBehaviour.html" t="n">AutoMappingBehaviour</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/AutoMappingInherited$.html" t="n">AutoMappingInherited</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/Binding$.html" t="n" class="documentableName ">Binding</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Provides compile time checked inline parameter bindings. == Syntax == General notation</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Provides compile time checked inline parameter bindings. == Syntax == General notation</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span><span class="hideable"> </span>{?[T](propertyName, jdbcType=DBT, typeHandler=T[TH], mode=MD, numericScale=NS, resultMap=RM)}
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+              <p>Where</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span>- T                : JavaType      : Type of the parameter property, Optional
+</span><span line-number="2" class=""><span class="tooltip-container"></span>- propertyName     : String        : Name of the parameter property, Required
+</span><span line-number="3" class=""><span class="tooltip-container"></span>- DBT              : JdbcType      : Any value of org.mybatis.scala.mapping.JdbcType, Optional
+</span><span line-number="4" class=""><span class="tooltip-container"></span>- TH               : TypeHandler   : A TypeHandler implementation class, Optional
+</span><span line-number="5" class=""><span class="tooltip-container"></span>- MD               : ParamModeEnum : Any of (ModeIN, ModeOUT, ModeINOUT), Optional
+</span><span line-number="6" class=""><span class="tooltip-container"></span>- NS               : Int           : Numeric Scale, Optional
+</span><span line-number="7" class=""><span class="tooltip-container"></span>- RM               : ResultMap     : A ResultMap Object, Optional
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+              <p>Simplified Notation If you need to specify only the property name, you ca use this simplified notation:</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span><span class="hideable"> </span>{propertyName?}
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+              <p>== Code Examples ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span>
+</span><span line-number="2" class=""><span class="tooltip-container"></span>    SELECT * FROM person
+</span><span line-number="3" class=""><span class="tooltip-container"></span>    WHERE name = {"name"?}
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span>
+</span><span line-number="2" class=""><span class="tooltip-container"></span>    SELECT * FROM task
+</span><span line-number="3" class=""><span class="tooltip-container"></span>    WHERE due_date = {?("date", typeHandler=T[JodaTimeTypeHandler])}
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/Binding$.html" t="n">Binding</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="case">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">case </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/Case.html" t="n" class="documentableName ">Case</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">value</span>: <span data-unresolved-link="" t="t">String</span>, <span t="k"></span><span data-unresolved-link="" t="n">resultMap</span>: <a href="mapping/ResultMap.html" t="t">ResultMap</a>[<span data-unresolved-link="" t="t">Any</span>])
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A result map reference based on some discriminator value.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A result map reference based on some discriminator value.</p>
+             </div>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">resultMap</dt>
+              <dd class="body-medium">
+               <p>A ResultMap to be used if value matches</p>
+              </dd>
+              <dt class="body-small">value</dt>
+              <dd class="body-medium">
+               <p>A discriminator value</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">See also</dt>
+              <dd class="body-medium">
+               <div>
+                <div>
+                 <p><a href="mapping/ResultMap.html">org.mybatis.scala.mapping.ResultMap</a></p>
+                </div>
+               </div>
+              </dd>
+              <dt class="body-small">Version</dt>
+              <dd class="body-medium">
+               <p>$Revision$</p>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <span data-unresolved-link="" t="n">Serializable</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Product</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Equals</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/Delete.html" t="n" class="documentableName ">Delete</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>]<span t="k"> extends </span><a href="mapping/Statement.html" t="t">Statement</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Int</span>]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A mapped SQL DELETE statement. Basically this defines a function: (Param =&gt; Int)</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A mapped SQL DELETE statement. Basically this defines a function: (Param =&gt; Int)</p>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>Input parameter type of the apply method.</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Version</dt>
+              <dd class="body-medium">
+               <p>$Revision$</p>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Int</span>]
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/Insert.html" t="n" class="documentableName ">Insert</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>]<span t="k"> extends </span><a href="mapping/Statement.html" t="t">Statement</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Int</span>]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A mapped SQL INSERT statement. Basically this defines a function: (Param =&gt; Int)</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A mapped SQL INSERT statement. Basically this defines a function: (Param =&gt; Int)</p>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>Input parameter type of the apply method.</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Version</dt>
+              <dd class="body-medium">
+               <p>$Revision$</p>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Int</span>]
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/JdbcGeneratedKey$.html" t="n" class="documentableName ">JdbcGeneratedKey</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Factory of JdbcGeneratedKey</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Factory of JdbcGeneratedKey</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/JdbcGeneratedKey.html">class</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/JdbcGeneratedKey$.html" t="n">JdbcGeneratedKey</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"></span><span class="kind"><span t="k">class </span></span><a href="mapping/JdbcGeneratedKey.html" t="n" class="documentableName ">JdbcGeneratedKey</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">keyColumn_</span>: <span data-unresolved-link="" t="t">String</span>, <span t="k"></span><span data-unresolved-link="" t="n">keyProperty_</span>: <span data-unresolved-link="" t="t">String</span>)<span t="k"> extends </span><a href="mapping/KeyGenerator.html" t="t">KeyGenerator</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>JDBC 3 Key Generator implementation. This uses JDBC generatedKeys</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>JDBC 3 Key Generator implementation. This uses JDBC generatedKeys</p>
+             </div>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">keyColumn</dt>
+              <dd class="body-medium">
+               <p>Column to be read from the generated keys resultset.</p>
+              </dd>
+              <dt class="body-small">keyProperty</dt>
+              <dd class="body-medium">
+               <p>Property to be set with the generated key value.</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/JdbcGeneratedKey$.html">object</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/KeyGenerator.html" t="n">KeyGenerator</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/JdbcType$.html" t="n" class="documentableName ">JdbcType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A wrapper of <span data-unresolved-link="">org.apache.ibatis.type.JdbcType</span> values.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A wrapper of <span data-unresolved-link="">org.apache.ibatis.type.JdbcType</span> values.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/JdbcType.html">trait</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/JdbcType$.html" t="n">JdbcType</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="sealed">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">sealed </span></span><span class="kind"><span t="k">trait </span></span><a href="mapping/JdbcType.html" t="n" class="documentableName ">JdbcType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A wrapper of <span data-unresolved-link="">org.apache.ibatis.type.JdbcType</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A wrapper of <span data-unresolved-link="">org.apache.ibatis.type.JdbcType</span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/JdbcType$.html">object</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">trait </span></span><a href="mapping/KeyGenerator.html" t="n" class="documentableName ">KeyGenerator</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Abstract KeyGenerator This trait must be implemented by any KeyGenerator.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Abstract KeyGenerator This trait must be implemented by any KeyGenerator.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 class <a href="mapping/JdbcGeneratedKey.html" t="n">JdbcGeneratedKey</a>
+                </div>
+                <div>
+                 class <a href="mapping/SqlGeneratedKey.html" t="n">SqlGeneratedKey</a>[<span t="t">Type</span>]
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="case">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">case </span></span><span class="kind"><span t="k">object </span></span><a href="mapping/ModeIN$.html" t="n" class="documentableName ">ModeIN</a><span t="k"> extends </span><a href="mapping/ParamModeEnum.html" t="t">ParamModeEnum</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <span data-unresolved-link="" t="n">Singleton</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Product</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Mirror</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Serializable</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Product</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Equals</span>
+                </div>
+                <div>
+                 class <a href="mapping/ParamModeEnum.html" t="n">ParamModeEnum</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/ModeIN$.html" t="n">ModeIN</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="case">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">case </span></span><span class="kind"><span t="k">object </span></span><a href="mapping/ModeINOUT$.html" t="n" class="documentableName ">ModeINOUT</a><span t="k"> extends </span><a href="mapping/ParamModeEnum.html" t="t">ParamModeEnum</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <span data-unresolved-link="" t="n">Singleton</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Product</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Mirror</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Serializable</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Product</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Equals</span>
+                </div>
+                <div>
+                 class <a href="mapping/ParamModeEnum.html" t="n">ParamModeEnum</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/ModeINOUT$.html" t="n">ModeINOUT</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="case">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">case </span></span><span class="kind"><span t="k">object </span></span><a href="mapping/ModeOUT$.html" t="n" class="documentableName ">ModeOUT</a><span t="k"> extends </span><a href="mapping/ParamModeEnum.html" t="t">ParamModeEnum</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <span data-unresolved-link="" t="n">Singleton</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Product</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Mirror</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Serializable</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Product</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Equals</span>
+                </div>
+                <div>
+                 class <a href="mapping/ParamModeEnum.html" t="n">ParamModeEnum</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/ModeOUT$.html" t="n">ModeOUT</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"></span><span class="kind"><span t="k">class </span></span><a href="mapping/OptionTypeHandler.html" t="n" class="documentableName ">OptionTypeHandler</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">delegate</span>: <span data-unresolved-link="" t="t">TypeHandler</span>[<span data-unresolved-link="" t="t">T</span>])<span t="k"> extends </span><span data-unresolved-link="" t="t">TypeHandler</span>[<span data-unresolved-link="" t="t">Option</span>[<span t="t">T</span>]]</span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Generic scala.Option[T] TypeHandler. Wraps any TypeHandler[T] to support TypeHandler[Option[T]] == Example ==</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Generic scala.Option[T] TypeHandler. Wraps any TypeHandler[T] to support TypeHandler[Option[T]] == Example ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span><span class="hideable"> </span>class OptionIntegerTypeHandler extends OptionTypeHandler(new IntegerTypeHandler())
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <span data-unresolved-link="" t="n">TypeHandler</span>[<span data-unresolved-link="" t="t">Option</span>[<span t="t">T</span>]]
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptBigDecimalTypeHandler.html" t="n">OptBigDecimalTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptBlobTypeHandler.html" t="n">OptBlobTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptBooleanTypeHandler.html" t="n">OptBooleanTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptByteTypeHandler.html" t="n">OptByteTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptClobTypeHandler.html" t="n">OptClobTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptDateTypeHandler.html" t="n">OptDateTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptDoubleTypeHandler.html" t="n">OptDoubleTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptFloatTypeHandler.html" t="n">OptFloatTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptIntegerTypeHandler.html" t="n">OptIntegerTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptLongTypeHandler.html" t="n">OptLongTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptNClobTypeHandler.html" t="n">OptNClobTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptNStringTypeHandler.html" t="n">OptNStringTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptShortTypeHandler.html" t="n">OptShortTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptStringTypeHandler.html" t="n">OptStringTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptTimeTypeHandler.html" t="n">OptTimeTypeHandler</a>
+                </div>
+                <div>
+                 class <a href="mapping/TypeHandlers$$OptTimestampTypeHandler.html" t="n">OptTimestampTypeHandler</a>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="sealed">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">sealed </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/ParamModeEnum.html" t="n" class="documentableName ">ParamModeEnum</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">v</span>: <span data-unresolved-link="" t="t">String</span>)
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 object <a href="mapping/ModeIN$.html" t="n">ModeIN</a>
+                </div>
+                <div>
+                 object <a href="mapping/ModeINOUT$.html" t="n">ModeINOUT</a>
+                </div>
+                <div>
+                 object <a href="mapping/ModeOUT$.html" t="n">ModeOUT</a>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/Perform.html" t="n" class="documentableName ">Perform</a><span t="k"> extends </span><a href="mapping/Statement.html" t="t">Statement</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction0.html" t="t">SQLFunction0</a>[<span data-unresolved-link="" t="t">Int</span>]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A mapped SQL UPDATE statement. Basically this defines a function: (=&gt; Int)</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A mapped SQL UPDATE statement. Basically this defines a function: (=&gt; Int)</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction0.html" t="n">SQLFunction0</a>[<span data-unresolved-link="" t="t">Int</span>]
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">class </span></span><a href="mapping/ResultMap.html" t="n" class="documentableName ">ResultMap</a>[<span t="k"></span><span data-unresolved-link="" t="t">ResultType</span>](<span t="k"></span><span t="k">val </span><span data-unresolved-link="" t="n">parent</span>: <a href="mapping/ResultMap.html" t="t">ResultMap</a>[<span t="k">_</span>] = ...)(<span t="k">using </span><span t="k"></span><span data-unresolved-link="" t="n">evidence$1</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">ResultType</span>])
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Defines a mapping between JDBC Results and Java/Scala Classes.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Defines a mapping between JDBC Results and Java/Scala Classes.</p>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">ResultType</dt>
+              <dd class="body-medium">
+               <p>type of the resulting object</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">parent</dt>
+              <dd class="body-medium">
+               <p>if defined, this resultmap will inherit mappings from parent.</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/ResultSetType$.html" t="n" class="documentableName ">ResultSetType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Wrapper of org.apache.ibatis.mapping.ResultSetType values</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Wrapper of org.apache.ibatis.mapping.ResultSetType values</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/ResultSetType.html">trait</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/ResultSetType$.html" t="n">ResultSetType</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="sealed">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">sealed </span></span><span class="kind"><span t="k">trait </span></span><a href="mapping/ResultSetType.html" t="n" class="documentableName ">ResultSetType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Wrapper of org.apache.ibatis.mapping.ResultSetType</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Wrapper of org.apache.ibatis.mapping.ResultSetType</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/ResultSetType$.html">object</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">trait </span></span><a href="mapping/SQLFunction0.html" t="n" class="documentableName ">SQLFunction0</a>[<span t="k">+</span><span data-unresolved-link="" t="t">B</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 class <a href="mapping/Perform.html" t="n">Perform</a>
+                </div>
+                <div>
+                 class <a href="mapping/SelectList.html" t="n">SelectList</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMap.html" t="n">SelectMap</a>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOne.html" t="n">SelectOne</a>[<span t="t">Result</span>]
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">trait </span></span><a href="mapping/SQLFunction1.html" t="n" class="documentableName ">SQLFunction1</a>[<span t="k">-</span><span data-unresolved-link="" t="t">A</span>, <span t="k">+</span><span data-unresolved-link="" t="t">B</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 class <a href="mapping/Delete.html" t="n">Delete</a>[<span t="t">Param</span>]
+                </div>
+                <div>
+                 class <a href="mapping/Insert.html" t="n">Insert</a>[<span t="t">Param</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListBy.html" t="n">SelectListBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListByMap.html" t="n">SelectListByMap</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListPage.html" t="n">SelectListPage</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapBy.html" t="n">SelectMapBy</a>[<span t="t">Param</span>, <span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapPage.html" t="n">SelectMapPage</a>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOneBy.html" t="n">SelectOneBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOneByMap.html" t="n">SelectOneByMap</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/Update.html" t="n">Update</a>[<span t="t">Param</span>]
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">trait </span></span><a href="mapping/SQLFunction2.html" t="n" class="documentableName ">SQLFunction2</a>[<span t="k">-</span><span data-unresolved-link="" t="t">A</span>, <span t="k">-</span><span data-unresolved-link="" t="t">B</span>, <span t="k">+</span><span data-unresolved-link="" t="t">C</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 class <a href="mapping/SelectListPageBy.html" t="n">SelectListPageBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapPageBy.html" t="n">SelectMapPageBy</a>[<span t="t">Param</span>, <span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="sealed">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">sealed </span></span><span class="kind"><span t="k">trait </span></span><a href="mapping/Select.html" t="n" class="documentableName ">Select</a><span t="k"> extends </span><a href="mapping/Statement.html" t="t">Statement</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Base class for all Select statements.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Base class for all Select statements.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 class <a href="mapping/SelectList.html" t="n">SelectList</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListBy.html" t="n">SelectListBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListByMap.html" t="n">SelectListByMap</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListPage.html" t="n">SelectListPage</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListPageBy.html" t="n">SelectListPageBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMap.html" t="n">SelectMap</a>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapBy.html" t="n">SelectMapBy</a>[<span t="t">Param</span>, <span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapPage.html" t="n">SelectMapPage</a>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapPageBy.html" t="n">SelectMapPageBy</a>[<span t="t">Param</span>, <span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOne.html" t="n">SelectOne</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOneBy.html" t="n">SelectOneBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOneByMap.html" t="n">SelectOneByMap</a>[<span t="t">Result</span>]
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectList.html" t="n" class="documentableName ">SelectList</a>[<span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction0.html" t="t">SQLFunction0</a>[<span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a list of objects.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a list of objects.</p>
+              <p>== Details == This class defines a function: (=&gt; List[Result])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val findAll = new SelectList[Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person ORDER BY name"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val list = findAll()
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>retult type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction0.html" t="n">SQLFunction0</a>[<span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectListBy.html" t="n" class="documentableName ">SelectListBy</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>, <span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a list of objects using the input parameter.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a list of objects using the input parameter.</p>
+              <p>== Details == This class defines a function: (Param =&gt; List[Result])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val findByName = new SelectListBy[String,Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE name LIKE #{name}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val list = findByName("John%")
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>input parameter type</p>
+              </dd>
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>retult type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectListByMap.html" t="n" class="documentableName ">SelectListByMap</a>[<span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span data-unresolved-link="" t="t">Map</span>[<span data-unresolved-link="" t="t">String</span>, <span data-unresolved-link="" t="t">Any</span>], <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a list of objects using map.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a list of objects using map.</p>
+              <p>== Details == This class defines a function: (Map[String, Any] =&gt; Seq[Result])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val findByNameAndAge = new SelectListByMap[Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE name LIKE #{name} AND age BETWEEN #{minAge} AND #{maxAge}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val list = findByNameAndAge(Map("name" -&gt; "John%", "minAge" -&gt; 18, "maxAge" -&gt; 25))
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>result type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span data-unresolved-link="" t="t">Map</span>[<span data-unresolved-link="" t="t">String</span>, <span data-unresolved-link="" t="t">Any</span>], <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectListPage.html" t="n" class="documentableName ">SelectListPage</a>[<span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a list of objects with RowBounds.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a list of objects with RowBounds.</p>
+              <p>== Details == This class defines a function: (RowBounds =&gt; List[Result])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val findAll = new SelectListPage[Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person ORDER BY name"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val list = findAll(RowBounds(100, 20))
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>retult type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectListPageBy.html" t="n" class="documentableName ">SelectListPageBy</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>, <span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction2.html" t="t">SQLFunction2</a>[<span t="t">Param</span>, <a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a list of objects with RowBounds and one input parameter.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a list of objects with RowBounds and one input parameter.</p>
+              <p>== Details == This class defines a function: ((Param, RowBounds) =&gt; List[Result])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val findByName = new SelectListPageBy[String,Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE name LIKE #{name}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val list = findByName("John%", RowBounds(100, 20))
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>input parameter type</p>
+              </dd>
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>retult type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction2.html" t="n">SQLFunction2</a>[<span t="t">Param</span>, <a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Seq</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectMap.html" t="n" class="documentableName ">SelectMap</a>[<span t="k"></span><span data-unresolved-link="" t="t">ResultKey</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultValue</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">mapKey</span>: <span data-unresolved-link="" t="t">String</span>)(<span t="k">using </span><span t="k"></span><span data-unresolved-link="" t="n">evidence$1</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">ResultValue</span>])<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction0.html" t="t">SQLFunction0</a>[<span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a Map of objects.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a Map of objects.</p>
+              <p>== Details == This class defines a function: (=&gt; Map[ResultKey, ResultValue])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val peopleMapById = new SelectMap[Long,Person](mapKey="id") {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val people = peopleMapById()
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   val p = people(5)
+</span><span line-number="11" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="12" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">ResultKey</dt>
+              <dd class="body-medium">
+               <p>map Key type</p>
+              </dd>
+              <dt class="body-small">ResultValue</dt>
+              <dd class="body-medium">
+               <p>map Value type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">mapKey</dt>
+              <dd class="body-medium">
+               <p>Property to be used as map key</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction0.html" t="n">SQLFunction0</a>[<span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectMapBy.html" t="n" class="documentableName ">SelectMapBy</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultKey</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultValue</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">mapKey</span>: <span data-unresolved-link="" t="t">String</span>)(<span t="k">using </span><span t="k"></span><span data-unresolved-link="" t="n">evidence$1</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">Param</span>], <span t="k"></span><span data-unresolved-link="" t="n">evidence$2</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">ResultValue</span>])<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a Map of objects using an input parameter.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a Map of objects using an input parameter.</p>
+              <p>== Details == This class defines a function: (Param =&gt; Map[ResultKey, ResultValue])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val peopleMapById = new SelectMapBy[String,Long,Person](mapKey="id") {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE name LIKE #{name}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val people = peopleMapById("John%")
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   val p = people(3)
+</span><span line-number="11" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="12" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>input parameter type</p>
+              </dd>
+              <dt class="body-small">ResultKey</dt>
+              <dd class="body-medium">
+               <p>map Key type</p>
+              </dd>
+              <dt class="body-small">ResultValue</dt>
+              <dd class="body-medium">
+               <p>map Value type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">mapKey</dt>
+              <dd class="body-medium">
+               <p>Property to be used as map key</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectMapPage.html" t="n" class="documentableName ">SelectMapPage</a>[<span t="k"></span><span data-unresolved-link="" t="t">ResultKey</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultValue</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">mapKey</span>: <span data-unresolved-link="" t="t">String</span>)(<span t="k">using </span><span t="k"></span><span data-unresolved-link="" t="n">evidence$1</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">ResultValue</span>])<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a Map of objects with RowBounds.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a Map of objects with RowBounds.</p>
+              <p>== Details == This class defines a function: (RowBounds =&gt; Map[ResultKey, ResultValue])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val peopleMapById = new SelectMapPage[Long,Person](mapKey="id") {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val people = peopleMapById(RowBounds(100,20))
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   val p = people(3)
+</span><span line-number="11" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="12" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">ResultKey</dt>
+              <dd class="body-medium">
+               <p>map Key type</p>
+              </dd>
+              <dt class="body-small">ResultValue</dt>
+              <dd class="body-medium">
+               <p>map Value type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">mapKey</dt>
+              <dd class="body-medium">
+               <p>Property to be used as map key</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectMapPageBy.html" t="n" class="documentableName ">SelectMapPageBy</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultKey</span>, <span t="k"></span><span data-unresolved-link="" t="t">ResultValue</span>](<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">mapKey</span>: <span data-unresolved-link="" t="t">String</span>)(<span t="k">using </span><span t="k"></span><span data-unresolved-link="" t="n">evidence$1</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">Param</span>], <span t="k"></span><span data-unresolved-link="" t="n">evidence$2</span>: <span data-unresolved-link="" t="t">ClassTag</span>[<span data-unresolved-link="" t="t">ResultValue</span>])<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction2.html" t="t">SQLFunction2</a>[<span t="t">Param</span>, <a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a Map of objects with RowBounds and one input parameter.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a Map of objects with RowBounds and one input parameter.</p>
+              <p>== Details == This class defines a function: ((Param, RowBounds) =&gt; Map[ResultKey, ResultValue])</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val peopleMapById = new SelectMapPageBy[String,Long,Person](mapKey="id") {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE name LIKE #{name}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val people = peopleMapById("John%", RowBounds(100,20))
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   val p = people(3)
+</span><span line-number="11" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="12" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>input parameter type</p>
+              </dd>
+              <dt class="body-small">ResultKey</dt>
+              <dd class="body-medium">
+               <p>map Key type</p>
+              </dd>
+              <dt class="body-small">ResultValue</dt>
+              <dd class="body-medium">
+               <p>map Value type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Value parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">mapKey</dt>
+              <dd class="body-medium">
+               <p>Property to be used as map key</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction2.html" t="n">SQLFunction2</a>[<span t="t">Param</span>, <a href="session/RowBounds.html" t="t">RowBounds</a>, <span data-unresolved-link="" t="t">Map</span>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectOne.html" t="n" class="documentableName ">SelectOne</a>[<span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction0.html" t="t">SQLFunction0</a>[<span data-unresolved-link="" t="t">Option</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a single object.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a single object.</p>
+              <p>== Details == This class defines a function: (=&gt; Result)</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val find = new SelectOne[Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE id = 1"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val p = find()
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>retult type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction0.html" t="n">SQLFunction0</a>[<span data-unresolved-link="" t="t">Option</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectOneBy.html" t="n" class="documentableName ">SelectOneBy</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>, <span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Option</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a single object using an input parameter.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a single object using an input parameter.</p>
+              <p>== Details == This class defines a function: (Param =&gt; Result)</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val find = new SelectOneBy[Int,Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE id = #{id}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val p = find(1)
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>input parameter type</p>
+              </dd>
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>retult type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Option</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SelectOneByMap.html" t="n" class="documentableName ">SelectOneByMap</a>[<span t="k"></span><span data-unresolved-link="" t="t">Result</span>]<span t="k"> extends </span><a href="mapping/Select.html" t="t">Select</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span data-unresolved-link="" t="t">Map</span>[<span data-unresolved-link="" t="t">String</span>, <span data-unresolved-link="" t="t">Any</span>], <span data-unresolved-link="" t="t">Option</span>[<span t="t">Result</span>]]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Query for a single object using a map.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Query for a single object using a map.</p>
+              <p>== Details == This class defines a function: (Map[String, Any] =&gt; Result)</p>
+              <p>== Sample code ==</p>
+              <div class="snippet mono-small-block">
+               <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span> val find = new SelectOneByMap[Person] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span>   def xsql = "SELECT * FROM person WHERE age = #{age} AND name = #{name}"
+</span><span line-number="3" class=""><span class="tooltip-container"></span> }
+</span><span line-number="4" class=""><span class="tooltip-container"></span>
+</span><span line-number="5" class=""><span class="tooltip-container"></span> // Configuration etc .. omitted ..
+</span><span line-number="6" class=""><span class="tooltip-container"></span>
+</span><span line-number="7" class=""><span class="tooltip-container"></span> // Then use it
+</span><span line-number="8" class=""><span class="tooltip-container"></span> db.readOnly {
+</span><span line-number="9" class=""><span class="tooltip-container"></span>   val p = find(Map("age" -&gt; 25, "name" -&gt; "Anon"))
+</span><span line-number="10" class=""><span class="tooltip-container"></span>   ...
+</span><span line-number="11" class=""><span class="tooltip-container"></span> }
+</span></code></pre>
+               <div class="buttons"></div>
+              </div>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Result</dt>
+              <dd class="body-medium">
+               <p>result type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span data-unresolved-link="" t="t">Map</span>[<span data-unresolved-link="" t="t">String</span>, <span data-unresolved-link="" t="t">Any</span>], <span data-unresolved-link="" t="t">Option</span>[<span t="t">Result</span>]]
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/SqlGeneratedKey.html" t="n" class="documentableName ">SqlGeneratedKey</a>[<span t="k"></span><span data-unresolved-link="" t="t">Type</span>]<span t="k"> extends </span><a href="mapping/KeyGenerator.html" t="t">KeyGenerator</a></span><span class="signature-long"></span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Base class to define a native SQL Key generator.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Base class to define a native SQL Key generator.</p>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Type</dt>
+              <dd class="body-medium">
+               <p>result type of the generated key. == Sample code ==</p>
+               <div class="snippet mono-small-block">
+                <pre><code class="language-"><span line-number="1" class=""><span class="tooltip-container"></span><span class="hideable"> </span>keyGenerator = new SqlGeneratedKey[Long] {
+</span><span line-number="2" class=""><span class="tooltip-container"></span><span class="hideable"> </span>  keyProperty = "myId"
+</span><span line-number="3" class=""><span class="tooltip-container"></span><span class="hideable"> </span>  def xsql = "SELECT currval('my_sequence')"
+</span><span line-number="4" class=""><span class="tooltip-container"></span><span class="hideable"> </span>}
+</span></code></pre>
+                <div class="buttons"></div>
+               </div>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/KeyGenerator.html" t="n">KeyGenerator</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">trait </span></span><a href="mapping/Statement.html" t="n" class="documentableName ">Statement</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Abstract SQL statement mapping.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Abstract SQL statement mapping.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Version</dt>
+              <dd class="body-medium">
+               <p>$Revision$</p>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Known subtypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block subtypes">
+                <div>
+                 class <a href="mapping/Delete.html" t="n">Delete</a>[<span t="t">Param</span>]
+                </div>
+                <div>
+                 class <a href="mapping/Insert.html" t="n">Insert</a>[<span t="t">Param</span>]
+                </div>
+                <div>
+                 class <a href="mapping/Perform.html" t="n">Perform</a>
+                </div>
+                <div>
+                 trait <a href="mapping/Select.html" t="n">Select</a>
+                </div>
+                <div>
+                 class <a href="mapping/SelectList.html" t="n">SelectList</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListBy.html" t="n">SelectListBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListByMap.html" t="n">SelectListByMap</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListPage.html" t="n">SelectListPage</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectListPageBy.html" t="n">SelectListPageBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMap.html" t="n">SelectMap</a>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapBy.html" t="n">SelectMapBy</a>[<span t="t">Param</span>, <span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapPage.html" t="n">SelectMapPage</a>[<span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectMapPageBy.html" t="n">SelectMapPageBy</a>[<span t="t">Param</span>, <span t="t">ResultKey</span>, <span t="t">ResultValue</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOne.html" t="n">SelectOne</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOneBy.html" t="n">SelectOneBy</a>[<span t="t">Param</span>, <span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/SelectOneByMap.html" t="n">SelectOneByMap</a>[<span t="t">Result</span>]
+                </div>
+                <div>
+                 class <a href="mapping/Update.html" t="n">Update</a>[<span t="t">Param</span>]
+                </div>
+                <span class="show-all-code show-content text-button h100">Show all</span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/StatementType$.html" t="n" class="documentableName ">StatementType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Wrapper of org.apache.ibatis.mapping.StatementType values</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Wrapper of org.apache.ibatis.mapping.StatementType values</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/StatementType.html">trait</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/StatementType$.html" t="n">StatementType</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="sealed">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">sealed </span></span><span class="kind"><span t="k">trait </span></span><a href="mapping/StatementType.html" t="n" class="documentableName ">StatementType</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Wrapper of org.apache.ibatis.mapping.StatementType</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Wrapper of org.apache.ibatis.mapping.StatementType</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/StatementType$.html">object</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">class </span></span><a href="mapping/T.html" t="n" class="documentableName ">T</a>[<span t="k"></span><span data-unresolved-link="" t="t">t</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Utility to wrap types with reflection capabilities via ClassTag. Use T[MyType] instead of classOf[MyType]</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Utility to wrap types with reflection capabilities via ClassTag. Use T[MyType] instead of classOf[MyType]</p>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">t</dt>
+              <dd class="body-medium">
+               <p>wrapped type</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/T$.html">object</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/T$.html" t="n" class="documentableName ">T</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Syntactic sugar to support "T[MyType]" instead of new T[MyType]</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Syntactic sugar to support "T[MyType]" instead of new T[MyType]</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Companion</dt>
+              <dd class="body-medium">
+               <a href="mapping/T.html">class</a>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/T$.html" t="n">T</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="mapping/TypeHandlers$.html" t="n" class="documentableName ">TypeHandlers</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Builtin Option TypeHandlers</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Builtin Option TypeHandlers</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+              <dt class="body-small">Self type</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <span></span>
+                <div>
+                 <a href="mapping/TypeHandlers$.html" t="n">TypeHandlers</a>.<span t="k">type</span>
+                </div>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" data-f-keywords="abstract">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="signature-short"><span class="modifiers"><span t="k">abstract </span></span><span class="kind"><span t="k">class </span></span><a href="mapping/Update.html" t="n" class="documentableName ">Update</a>[<span t="k"></span><span data-unresolved-link="" t="t">Param</span>]<span t="k"> extends </span><a href="mapping/Statement.html" t="t">Statement</a><span t="k">, </span></span><span class="signature-long"><a href="mapping/SQLFunction1.html" t="t">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Int</span>]</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>A mapped SQL UPDATE statement. Basically this defines a function: (Param =&gt; Int)</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>A mapped SQL UPDATE statement. Basically this defines a function: (Param =&gt; Int)</p>
+             </div>
+             <h2 class="h200">Type parameters</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Param</dt>
+              <dd class="body-medium">
+               <p>Input parameter type of the apply method.</p>
+              </dd>
+             </dl>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Version</dt>
+              <dd class="body-medium">
+               <p>$Revision$</p>
+              </dd>
+              <dt class="body-small">Supertypes</dt>
+              <dd class="body-medium">
+               <div class="mono-small-block supertypes">
+                <div>
+                 trait <a href="mapping/SQLFunction1.html" t="n">SQLFunction1</a>[<span t="t">Param</span>, <span data-unresolved-link="" t="t">Int</span>]
+                </div>
+                <div>
+                 trait <a href="mapping/Statement.html" t="n">Statement</a>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Object</span>
+                </div>
+                <div>
+                 trait <span data-unresolved-link="" t="n">Matchable</span>
+                </div>
+                <div>
+                 class <span data-unresolved-link="" t="n">Any</span>
+                </div>
+                <span></span>
+               </div>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Types">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Types</h4>
+        </div>
+        <div class="documentableElement" id="TypeHandler-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">type </span></span><a href="mapping.html#TypeHandler-0" t="n" class="documentableName ">TypeHandler</a>[<span t="k"></span><span data-unresolved-link="" t="t">T</span>] = <span data-unresolved-link="" t="t">TypeHandler</span>[<span data-unresolved-link="" t="t">T</span>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Alias of <span data-unresolved-link="">org.apache.ibatis.type.TypeHandler</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Alias of <span data-unresolved-link="">org.apache.ibatis.type.TypeHandler</span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small"></dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="XSQL-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">type </span></span><a href="mapping.html#XSQL-0" t="n" class="documentableName ">XSQL</a> = <span data-unresolved-link="" t="t">Node</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Alias of <span data-unresolved-link="">scala.xml.Node</span></p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Alias of <span data-unresolved-link="">scala.xml.Node</span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small"></dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
+    <section id="Implicits">
+     <div data-togglable="Implicits" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Implicits" class="h400">Implicits</h3>
+      </div>
+      <section id="Implicits">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Implicits</h4>
+        </div>
+        <div class="documentableElement" id="string_to_xsql-ae6" data-f-keywords="implicit">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"><span t="k">implicit </span></span><span class="kind"><span t="k">def </span></span><a href="mapping.html#string_to_xsql-ae6" t="n" class="documentableName ">string_to_xsql</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">s</span>: <span data-unresolved-link="" t="t">String</span>): <a href="mapping.html#XSQL-0" t="t">XSQL</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Implicit conversion from String to XSQL</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Implicit conversion from String to XSQL</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small"></dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
+   </div>
+  </div>
+ </div>
+</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Attributes</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Type-members">Type members</a><ul><li><a href="#Classlikes">Classlikes</a></li><li><a href="#Types">Types</a></li></ul></li><li><a href="#Implicits">Implicits</a><ul><li><a href="#Implicits">Implicits</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small"><div class="left-container">Generated with</div><div class="right-container"><div class="text"></div></div><div class="text-mobile"></div></div></div></div></body></html>
